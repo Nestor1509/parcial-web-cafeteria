@@ -1,0 +1,18 @@
+main { max-width: 920px; margin: 0 auto; padding: 48px 20px; }
+header { margin-bottom: 30px; border-bottom: 2px solid #345941; }
+header p { color: #526554; font-weight: bold; }
+h1, h2 { font-family: Georgia, serif; }
+h1 { margin: 10px 0 24px; font-size: clamp(2rem, 5vw, 3.3rem); }
+h2 { margin: 0 0 14px; }
+.columnas { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: start; }
+section { background: white; border: 1px solid #cdd4c9; padding: 24px; border-radius: 8px; }
+.plato, .total { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.plato { width: 100%; text-align: left; padding: 14px; margin: 4px 0; background: white; color: inherit; border: 1px solid #b9c6b9; border-radius: 5px; }
+.plato[aria-pressed="true"] { background: #e8f1e5; border: 2px solid #345941; padding: 13px; }
+label { display: block; margin: 16px 0; }
+input { display: block; width: 100%; padding: 9px; margin-top: 6px; border: 1px solid #849487; border-radius: 4px; }
+.total { border-top: 1px solid #cdd4c9; padding-top: 16px; }
+.confirmar { width: 100%; border: 0; background: #345941; color: white; border-radius: 4px; padding: 12px; }
+.confirmar:disabled { opacity: .55; cursor: default; }
+[role="status"]:empty { margin: 0; }
+@media (max-width: 680px) { .columnas { grid-template-columns: 1fr; } }
